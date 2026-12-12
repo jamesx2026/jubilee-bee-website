@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Jubilee Bee — Claw Machine Rentals for Weddings &amp; Events</title>
+<title>Claw Machine Rentals for Weddings &amp; Events in Vancouver &amp; BC | Jubilee Bee</title>
 <meta name="description" content="Claw machine rentals for weddings, receptions & events in Vancouver, Surrey, Richmond, Burnaby & across British Columbia. Plush prizes, attendant, full setup." />
 <meta name="keywords" content="wedding claw machine rental Vancouver, claw machine rental BC, wedding reception entertainment, bridal shower games Vancouver, wedding prize machine, Vancouver Island event rentals, claw machine party rental, Surrey event rentals, Richmond wedding entertainment" />
 <meta name="author" content="Jubilee Bee Event Rentals" />
@@ -31,7 +31,7 @@
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://jubileebee.ca/" />
-<meta property="og:title" content="Jubilee Bee — Claw Machine Rentals for Weddings &amp; Events" />
+<meta property="og:title" content="Claw Machine Rentals for Weddings &amp; Events in Vancouver &amp; BC | Jubilee Bee" />
 <meta property="og:description" content="An elegant claw machine rental experience for weddings, parties & celebrations across British Columbia. Curated plush keepsakes, white-glove service." />
 <meta property="og:image" content="https://jubileebee.ca/og-image.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -42,7 +42,7 @@
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Jubilee Bee — Claw Machine Rentals for Weddings &amp; Events" />
+<meta name="twitter:title" content="Claw Machine Rentals for Weddings &amp; Events in Vancouver &amp; BC | Jubilee Bee" />
 <meta name="twitter:description" content="An elegant claw machine rental experience for weddings, parties & celebrations across British Columbia." />
 <meta name="twitter:image" content="https://jubileebee.ca/og-image.jpg" />
 
@@ -67,7 +67,7 @@
     "addressCountry": "CA"
   },
   "geo": {
-    "@type": "Geo",
+    "@type": "GeoCoordinates",
     "latitude": "49.2827",
     "longitude": "-123.1207"
   },
@@ -315,8 +315,11 @@
   .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 640px; }
   .hero-copy { display: flex; flex-direction: column; justify-content: center; padding: 80px clamp(32px,5vw,88px); }
   .hero-copy .script { font-size: 46px; line-height: .8; margin-bottom: 6px; display: block; }
-  .hero-copy h1 { font-size: clamp(48px, 6vw, 82px); font-weight: 500; }
-  .hero-copy h1 .thin { font-style: italic; font-weight: 400; color: var(--mocha); }
+  /* The h1 wraps the eyebrow, script line and title so search engines read the full
+     visible heading. display:contents keeps the three pieces laid out exactly as before. */
+  .hero-copy h1.hero-h1 { display: contents; font: inherit; color: inherit; letter-spacing: inherit; }
+  .hero-copy .hero-title { display: block; font-family: 'Cormorant Garamond', Georgia, serif; color: var(--mocha-deep); line-height: 1.12; letter-spacing: .01em; font-size: clamp(48px, 6vw, 82px); font-weight: 500; }
+  .hero-copy .hero-title .thin { font-style: italic; font-weight: 400; color: var(--mocha); }
   .hero-copy p { margin: 26px 0 34px; font-size: 17px; max-width: 440px; color: var(--mocha); }
   .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
   .hero-photo { position: relative; background: var(--sand); overflow: hidden; }
@@ -588,7 +591,7 @@
   "@type": "WebPage",
   "@id": "https://jubileebee.ca/#webpage",
   "url": "https://jubileebee.ca/",
-  "name": "Jubilee Bee — Claw Machine Rentals for Weddings & Events",
+  "name": "Claw Machine Rentals for Weddings & Events in Vancouver & BC | Jubilee Bee",
   "description": "Claw machine rentals for weddings, receptions & events in Vancouver, Surrey, Richmond, Burnaby & across British Columbia. Plush prizes, attendant, full setup.",
   "inLanguage": "en-CA",
   "isPartOf": {
@@ -641,9 +644,11 @@
 <!-- HERO -->
 <section class="hero">
   <div class="hero-copy">
-    <span class="eyebrow">Claw machine rentals for weddings &amp; events</span>
-    <span class="script">A little</span>
-    <h1>buzz for every<br><span class="thin">celebration</span></h1>
+    <h1 class="hero-h1">
+      <span class="eyebrow">Claw machine rentals for weddings &amp; events</span>
+      <span class="script">A little</span>
+      <span class="hero-title">buzz for every<br><span class="thin">celebration</span></span>
+    </h1>
     <p>An elegant, interactive keepsake experience for weddings, parties &amp; every occasion — premium plush prizes your guests win, and take home to remember the day.</p>
     <div class="hero-cta">
       <a class="btn btn-solid" href="#contact">Request a quote</a>
